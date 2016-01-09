@@ -6,10 +6,10 @@ Understand the ecological dynamics of Mayaro virus across a land use gradient in
 
 ###Proposed Team
 --
-Matthew Miller, SNOMNH and University of Oklahoma
-Sandra Lopez-Verges, Gorgas Memorial Institute of Health Studies
-Jose Loaiza, INDICASAT-AIP
-Meg Crawfoot, UC Davis 
+Matthew Miller, SNOMNH and University of Oklahoma   
+Sandra Lopez-Verges, Gorgas Memorial Institute of Health Studies   
+Jose Loaiza, INDICASAT-AIP   
+Meg Crawfoot, UC Davis   
 
 ###Background
 --
