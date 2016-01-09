@@ -15,6 +15,7 @@ Meg Crawfoot, UC Davis
 ###Approach
 Work in eastern Panama Province<br>
  - Where exactly?  Issues with Kuna community?
+
 Monkey population density surveys in eastern Panama
 
 
